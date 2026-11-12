@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Artem RPO4 MiddleShop/Artem RPO4 MiddleShop.vcxproj" />
+  <Project Path="Artem RPO4 MiddleShop/Artem RPO4 MiddleShop.vcxproj" Id="8d227795-9136-4ba5-aec0-f99ee93e0f84" />
 </Solution>

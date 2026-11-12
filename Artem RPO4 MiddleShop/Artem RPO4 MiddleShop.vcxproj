@@ -144,6 +144,7 @@
     <ClCompile Include="authorization.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="serviceFunctions.cpp" />
+    <ClCompile Include="storage.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="accounts.hpp" />
