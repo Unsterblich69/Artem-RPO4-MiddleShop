@@ -343,3 +343,8 @@
 		 }
 	 }
  }
+
+ void ChangeStorage()
+ {
+
+ }
