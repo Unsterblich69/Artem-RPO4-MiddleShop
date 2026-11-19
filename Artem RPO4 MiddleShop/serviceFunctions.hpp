@@ -8,12 +8,14 @@
 
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
+bool IsNotSame(std::wstring &chooseName, std::wstring*nameArr, size_t nameArrSize);
 
 inline void Err()
 {
 	std::wcout << L"Неккоректный ввод\n\n";
 	Sleep(1500);
 }
+
 template<typename Arrtype>
 void FillArray(Arrtype* dinamiArr, Arrtype* staticArr, size_t commonSize)
 {
@@ -22,6 +24,20 @@ void FillArray(Arrtype* dinamiArr, Arrtype* staticArr, size_t commonSize)
 		dinamiArr[i] = staticArr[i];
 	}
 }
+
+template <class ArrType>
+void ArrPushBack(ArrType*& arr, size_t size)
+{
+	size++;
+	ArrType* temp = new ArrType[size];
+	for (size_t i = 0; i < size - 1; i++)
+	{
+		temp[i] = arr[i];
+	}
+	std::swap(temp, arr);
+	delete[]temp;
+}
+
 
 
 #endif // !_SERVICEFUNCTIONS_HPP_
