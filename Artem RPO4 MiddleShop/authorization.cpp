@@ -99,7 +99,7 @@ void SuperAdminMenu()
 
 		if (choose == L"1")
 		{
-			
+			Selling();
 		}
 		else if (choose == L"2")
 		{

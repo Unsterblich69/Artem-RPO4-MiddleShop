@@ -72,7 +72,7 @@
 			 std::wcout << idArr[i] << L"\t" << std::fixed << std::left << std::setw(30) << nameArr[i]
 				 << L"\t\t" << countArr[i] << L"\t" << std::setprecision(2) << priceArr[i] << L"\n";
 		 }
-		 system("pause");
+		 
 	 }
 	 else if (mode == 1)
 	 {
