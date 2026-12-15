@@ -259,4 +259,17 @@ void CheckArrDeleter()
 	totalPriceArrCheck = nullptr;
 }
 
+void ShowIncome()
+{
+	system("cls");
+	std::wcout << L"Наличные в кассе: " << cashBox << L"\n";
+	std::wcout << L"Доход за безналичный расчет: " << nonCashIncome << L"\n";
+	std::wcout << L"Доход за наличный расчет: " << cashIncome << L"\n";
+	std::wcout << L"Ваши продажи: " << salesArr[currentId] << L"\n";
+	std::wcout << L"Ваша премия: " << salesArr[currentId] * 0.01 << L"\n";
+	std::wcout << L"Ваши штрафы: " << fineArr[currentId] << L"\n\n";
+	std::wcout << L"Общий доход смены: " << cashIncome + nonCashIncome << L"\n\n";
+	system("pause");
+}
+
 

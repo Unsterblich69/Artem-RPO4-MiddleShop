@@ -7,6 +7,7 @@
 
 void Start();
 bool Login();
+bool Logout();
 void SuperAdminMenu();
 void AdminMenu();
 void UserMenu();

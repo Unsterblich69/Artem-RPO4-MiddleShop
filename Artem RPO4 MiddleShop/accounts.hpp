@@ -36,6 +36,7 @@ void CreateSet();
 void ChangePass();
 void ChangeStatus();
 void DeleteAccount();
+void ChangeFine();
 
 
 

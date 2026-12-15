@@ -686,6 +686,53 @@
 
  void ChangeStorageLimits()
  {
-	 std::wcout << L"\n\nВ процессе разработки\n\n";
-	 Sleep(1500);
+
+	 {
+		 std::wstring chooseSize, choose;
+		 size_t size = 0;
+
+		 while (true)
+		 {
+			 if (currentStatus != L"SuperAdmin")
+			 {
+				 std::wcout << L"У вас недостаточно полномочий";
+				 Sleep(1200);
+				 return;
+			 }
+			 std::wcout << L"Текущий размер склада: " << maxStorageSize << L"\n\n";
+			 std::wcout << L"Введите новый размер склада или \"exit\" для выхода: ";
+			 Getline(chooseSize);
+			 if (chooseSize == L"exit" || chooseSize == L"Exit")
+			 {
+				 std::wcout << L"Отмена изменения рвзмера скалада\n\n";
+				 Sleep(1500);
+				 return;
+			 }
+
+			 if (IsNumber(chooseSize))
+			 {
+				 size = std::stoull(chooseSize);
+				 if (size < currentStorageSize || size > 100000)
+				 {
+					 Err();
+				 }
+				 else
+				 {
+					 std::wcout << L"Введите пароль для подтверждения: ";
+					 Getline(choose);
+					 if (choose == passArr[0])
+					 {
+						 maxStorageSize = size;
+						 std::wcout << L"Успешно\n";
+						 Sleep(1200);
+						 return;
+					 }
+					 else
+					 {
+						 Err();
+					 }
+				 }
+			 }
+		 }
+	 }
  }
