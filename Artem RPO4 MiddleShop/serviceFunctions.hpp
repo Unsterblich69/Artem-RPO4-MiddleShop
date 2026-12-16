@@ -10,7 +10,7 @@
 
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
-bool IsNotSame(std::wstring &chooseName, std::wstring*nameArr, size_t nameArrSize);
+bool IsNotSame(const std::wstring &chooseName, std::wstring*nameArr, size_t nameArrSize);
 int IsNotSame(const int& id, size_t* idArrCheck, size_t idArrSize);
 
 inline void Err()
